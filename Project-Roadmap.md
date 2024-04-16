@@ -2,7 +2,7 @@
 - interface setup
     - custom cursor icon (crosshairs)
     - interface menus
-    - "always listening" command line
+    - locator bar integration
     - customizable aliases
 - basic geometry commands
 # Version 2.0
