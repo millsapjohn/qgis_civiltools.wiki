@@ -1,0 +1,1 @@
+CivilTools commands can be run in one of two ways: by navigating the CivilTools submenus under the main Plugins menu, or by using a keyboard shortcut.
